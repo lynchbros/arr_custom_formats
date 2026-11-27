@@ -34,6 +34,15 @@
       }
     },
     {
+      "name": "Lucano22",
+      "implementation": "ReleaseTitleSpecification",
+      "negate": false,
+      "required": false,
+      "fields": {
+        "value": "\\b(?i:Lucano22)\\b"
+      }
+    },
+    {
       "name": "SAUERKRAUT",
       "implementation": "ReleaseTitleSpecification",
       "negate": false,
