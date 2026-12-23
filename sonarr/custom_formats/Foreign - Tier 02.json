@@ -52,6 +52,15 @@
       }
     },
     {
+      "name": "KSC",
+      "implementation": "ReleaseTitleSpecification",
+      "negate": false,
+      "required": false,
+      "fields": {
+        "value": "\\b(?i:KSC)\\b"
+      }
+    },
+    {
       "name": "U-NEXT",
       "implementation": "ReleaseTitleSpecification",
       "negate": false,
