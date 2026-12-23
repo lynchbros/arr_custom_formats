@@ -7,21 +7,30 @@
   "includeCustomFormatWhenRenaming": true,
   "specifications": [
     {
-      "name": "GERMANIZER",
-      "implementation": "ReleaseTitleSpecification",
-      "negate": false,
-      "required": false,
-      "fields": {
-        "value": "\\b(?i:GERMANIZER)\\b"
-      }
-    },
-    {
       "name": "CHDWEB",
       "implementation": "ReleaseTitleSpecification",
       "negate": false,
       "required": false,
       "fields": {
         "value": "\\b(?i:CHDWEB)\\b"
+      }
+    },
+    {
+      "name": "DepWeb",
+      "implementation": "ReleaseTitleSpecification",
+      "negate": false,
+      "required": false,
+      "fields": {
+        "value": "\\b(?i:DepWeb)\\b"
+      }
+    },
+    {
+      "name": "GERMANIZER",
+      "implementation": "ReleaseTitleSpecification",
+      "negate": false,
+      "required": false,
+      "fields": {
+        "value": "\\b(?i:GERMANIZER)\\b"
       }
     },
     {
